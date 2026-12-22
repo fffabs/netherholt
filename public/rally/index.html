@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Turbo Turi — Netherholt</title><meta name="description" content="A rally game by Netherholt. One stage, 4.1 km of gravel, cliffs and harbour town in an all-black Delta Integrale."><meta property="og:title" content="Turbo Turi"><meta property="og:description" content="One stage, 4.1 km of gravel, cliffs and harbour town. Play it in your browser."><meta property="og:type" content="website"><meta name="theme-color" content="#0b131c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23e84a16'/><text x='16' y='23' font-family='sans-serif' font-weight='800' font-size='17' text-anchor='middle' fill='%23fff'>94</text></svg>">  <script type="module" crossorigin src="/rally/assets/index-B4drxO0T.js"></script>
+  <link rel="stylesheet" crossorigin href="/rally/assets/index-BeC5DuGe.css">
+</head><body>
+<canvas id="c"></canvas>
+<div id="hud" class="hide">
+  <div id="tl"><div id="time">0:00.0</div><div id="prog"></div><div id="wx"></div></div>
+  <div id="notes"><div id="note"></div><div id="next"></div></div>
+  <canvas id="map" width="300" height="250"></canvas>
+  <div id="br"><svg id="dmg" viewBox="0 0 44 84" aria-label="Car damage"><path data-z="0" d="M8 16Q22 -2 36 16L35 25H9z"/><path data-z="2" d="M4 28h6v32H4z"/><path data-z="3" d="M34 28h6v32h-6z"/><path data-z="4" d="M13 29h18v30H13z"/><path data-z="1" d="M9 63h26l1 11Q22 84 8 74z"/></svg><div><div id="sp"><span id="spd">0</span><small>km/h</small><span id="gear">1</span></div><div id="rpm"><i></i></div></div></div>
+  <div id="msg" role="status"></div><div id="big"></div>
+</div>
+<div id="title" class="hide"><h1>Turbo Turi</h1><p>One stage, 4.1 km. Highland gravel, a cliff road and the old harbour town.</p><div class="row"><button id="go">Start the stage</button><button id="demo" class="alt">Watch a demo run</button></div>
+  <dl><div><dt>Drive</dt><dd>W A S D or arrows</dd></div><div><dt>Handbrake</dt><dd>Space</dd></div><div><dt>Camera</dt><dd>C</dd></div><div><dt>Reset to road</dt><dd>R</dd></div><div><dt>Weather</dt><dd>1 to 5, 0 for auto</dd></div><div><dt>Sound, voice</dt><dd>M, V</dd></div></dl></div>
+<div id="end" class="hide"><h2>Stage complete</h2><div id="res"></div><div class="row"><button id="again">Run it again</button></div></div>
+<div id="load"><div><b>Turbo Turi</b><div id="bar"><i></i></div><span id="lt">Loading car and scenery</span></div></div>
+<div id="touch"><div id="stick"><i></i></div><button id="tb" aria-label="Brake">Brake</button><button id="th" aria-label="Handbrake">Hand</button><button id="tg" aria-label="Accelerate">Gas</button></div></body></html>
